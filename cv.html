@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Curriculum Vitae of David Castillo Bolado">
+
+    <title>Curriculum Vitae · David Castillo Bolado</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <style>
+
+    .cv-header {
+        margin-bottom: 45px;
+    }
+
+    .cv-header h1 {
+        margin-bottom: 10px;
+    }
+
+    .cv-header .subtitle {
+        margin: 0;
+        text-align: left;
+    }
+
+    .cv-section {
+        margin-bottom: 35px;
+    }
+
+    .cv-section h2 {
+        border-bottom: 1px solid #eee;
+    }
+
+    .cv-entry {
+        display: grid;
+        grid-template-columns: 160px 1fr;
+        gap: 20px;
+        margin-bottom: 25px;
+        align-items: start;
+    }
+
+    .cv-content h3 {
+        margin: 0 0 5px;
+    }
+
+    .cv-content p {
+        margin: 0;
+    }
+
+    .cv-content ul {
+        padding-left: 20px;
+        margin-top: 5px;
+    }
+
+    .cv-content li {
+        margin-bottom: 5px;
+    }
+
+    .cv-actions {
+        margin: 25px 0 40px;
+    }
+
+    .cv-actions button {
+        background: none;
+        border: 1px solid #111;
+        padding: 8px 14px;
+        font-family: inherit;
+        font-size: 0.9rem;
+        cursor: pointer;
+    }
+
+    .cv-actions button:hover {
+        background: #111;
+        color: #fff;
+    }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 45px;
+        font-size: 0.95rem;
+    }
+
+    @media screen and (max-width: 600px) {
+
+        .cv-entry {
+            grid-template-columns: 1fr;
+            gap: 2px;
+            margin-bottom: 25px;
+        }
+
+        .cv-date {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+    }
+
+    @page {
+        size: A4;
+        margin: 20mm;
+    }
+
+    @media print {
+
+        html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 100%;
+            font-size: 11pt;
+            line-height: 1.5;
+        }
+
+        main {
+            width: 100%;
+            max-width: none;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .cv-actions,
+        .back-link {
+            display: none !important;
+        }
+
+        h1, h2, h3 {
+            break-after: avoid;
+        }
+
+        .cv-entry {
+            break-inside: avoid;
+        }
+
+        a {
+            color: #111;
+            text-decoration: none;
+        }
+    }
+
+    </style>
+</head>
+
+<body>
+
+    <main>
+
+        <header class="cv-header">
+            <h1>Curriculum Vitae</h1>
+
+            <p class="subtitle">
+                David Castillo Bolado · Computer Scientist / Researcher
+            </p>
+        </header>
+
+        <section class="cv-section">
+            <h2>Education</h2>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Apr 2014
+                </div>
+                <div class="cv-content">
+                    <h3>Licence in Informatics Engineering</h3>
+                    <p>
+                        University of Las Palmas de Gran Canaria. Graduated with honors with thesis on <em>"Virtual
+                        Simulator of Rigid Endoscopy Techniques for Medical Training"</em>.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Oct 2009 – Sep 2010
+                </div>
+                <div class="cv-content">
+                    <h3>Exchange student in the TU-Braunschweig, Germany</h3>
+                    <p>Erasmus program.</p>
+                </div>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Dec 2016 – Feb 2023
+                </div>
+                <div class="cv-content">
+                    <h3>PhD at SIANI Institute / ULPGC</h3>
+                    <p>
+                        PhD thesis on Modular Neural Networks and Compositional Generalization: <em>"Contributions to a
+                        Methodology for the Building of Modular Neural Networks"</em>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Professional Experience</h2>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    May 2014 – Dec 2015
+                </div>
+                <div class="cv-content">
+                    <h3>Associate IT Consultant at msg-systems a.g. Passau, Germany.</h3>
+                    <p>
+                        Development of the software <em>SAP Dairy Management by msg</em>. Among the leading consultants
+                        specialized in cost calculation processes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Feb 2021 – Jun 2025
+                </div>
+                <div class="cv-content">
+                    <h3>Research Scientist at GoodAI Research s.r.o., Prague, Czech Republic.</h3>
+                    <p>
+                        Focus in memetics, continual learning, collective intelligence, and emergent behaviour. Co-lead
+                        of the Long-Term Memory team.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Jul 2025 – Present
+                </div>
+                <div class="cv-content">
+                    <h3><em>Sabbatical</em></h3>
+                    <p>
+                        Also doing independent research on recurrent architectures for language modelling and working
+                        on several personal projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Teaching experience</h2>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Jun 2017
+                </div>
+                <div class="cv-content">
+                    <h3>Instructor at the Deep Learning Workshop</h3>
+                    <p>
+                        Duration of 16 hours, organized in collaboration with Dr. Stetter ITQ S.L.U. in Parque
+                        Científico Tecnológico of the University of Las Palmas de Gran Canaria.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Research</h2>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Nov 2019
+                </div>
+                <div class="cv-content">
+                    <h3>Research collaboration with the VISILAB group at the University of Castilla-La Mancha</h3>
+                    <p>
+                        Contributed to demo on keyword spotting within BONSEYES project and to a proof of concept on
+                        automated diagnosis of optical microscopy medical images with deep convolutional networks. Took
+                        part in planning and technical meetings regarding automated series analysis and prediction for
+                        weather forecasting.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Mar 2019
+                </div>
+                <div class="cv-content">
+                    <h3>Full-paper presentation at AAAI-MAKE Symposium, Stanford University</h3>
+                    <p>
+                        <em>"Modularity as a Means for Complexity Management in Neural Networks Learning"</em><br>
+                        <a>https://ceur-ws.org/Vol-2350/paper8.pdf</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Jun 2020
+                </div>
+                <div class="cv-content">
+                    <h3>Article in <em>Neural Networks</em></h3>
+                    <p>
+                        <em>"Design and independent training of composable and reusable neural modules"</em><br>
+                        <a>https://doi.org/10.1016/j.neunet.2021.03.034</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Feb 2023
+                </div>
+                <div class="cv-content">
+                    <h3>PhD thesis</h3>
+                    <p>
+                        <em>"Contributions to a Methodology for the Building of Modular Neural Networks"</em><br>
+                        <a>https://hdl.handle.net/10553/120473</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="cv-entry">
+                <div class="cv-date">
+                    Dec 2024
+                </div>
+                <div class="cv-content">
+                    <h3>Paper at NeurIPS</h3>
+                    <p>
+                        <em>"Beyond Prompts: Dynamic Conversational Benchmarking of Large Language Models"</em><br>
+                        <a>https://openreview.net/forum?id=twFlD3C9Rt</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>Hands-on experience with <b>agile methodologies</b> and custom adaptations.</li>
+                <li>Experienced in remote work and international collaboration with teams and researchers worldwide.</li>
+                <li><b>Python and Julia</b> as main programming languages.</li>
+                <li>Experience with the <b>Machine-Learning Python stack (mostly PyTorch)</b> since 2016.</li>
+                <li>Experience in writing high-performance experiments and <b>GPU kernels in Julia.</b></li>
+            </ul>
+        </section>
+
+        <section class="cv-section">
+            <h2>Languages</h2>
+            <ul>
+                <li><b>Spanish</b> — Native.</li>
+                <li><b>English</b> — Professional proficiency. First Certificate in English.</li>
+                <li><b>German</b> — Professional proficiency. B2 level by the Berufsakademie Passau.</li>
+                <li><b>Spanish Sign Language</b> — Conversational Proficiency. A1 level.</li>
+            </ul>
+        </section>
+
+        <div class="cv-actions">
+            <button onclick="window.print()">
+                Download as PDF
+            </button>
+        </div>
+
+        <a href="index.html" class="back-link">
+            ← Back to homepage
+        </a>
+
+    </main>
+
+    <script>
+        document.querySelectorAll('a:not([href])').forEach(a => {
+            a.href = a.textContent.trim();
+        });
+    </script>
+</body>
+</html>
